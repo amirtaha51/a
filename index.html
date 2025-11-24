@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آپلود به Supabase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- منوی عمودی -->
+        <div class="sidebar">
+            <ul id="item-list">
+                <!-- آیتم‌ها از JS اضافه می‌شوند -->
+            </ul>
+            <button id="upload-btn">➕ آپلود عکس یا ویدئو</button>
+            <input type="file" id="file-input" style="display:none" accept="image/*,video/*">
+        </div>
+
+        <!-- بخش نمایش -->
+        <div class="content" id="content-display">
+            <p>روی گزینه‌ها کلیک کنید تا عکس یا ویدئو نمایش داده شود</p>
+        </div>
+    </div>
+
+    <!-- کتابخانه Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
